@@ -49,7 +49,7 @@ Seluruh kode dan arsitekturnya dibuat dari awal oleh [@IqwanXD](https://github.c
 
 | Editor | Preview | JetAgent |
 |:---:|:---:|:---:|
-| `docs/editor.png` | `docs/preview.png` | `docs/jetagent.png` |
+| `docs/editor.png` | `docs/preview.png` | `docs/jet.png` |
 
 ---
 
