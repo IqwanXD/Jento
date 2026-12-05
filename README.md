@@ -45,11 +45,9 @@ Seluruh kode dan arsitekturnya dibuat dari awal oleh [@IqwanXD](https://github.c
 
 ## Tampilan
 
-> Tambahkan screenshot ke folder `docs/` lalu ganti baris di bawah.
-
-| Editor | Preview | JetAgent |
+| Editor | Preview | Jet |
 |:---:|:---:|:---:|
-| `docs/editor.png` | `docs/preview.png` | `docs/jet.png` |
+| ![Editor](docs/editor.png) | ![Preview](docs/preview.png) | ![Jet](docs/jet.png) |
 
 ---
 
