@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-4CAF50" alt="License"></a>
-  <img src="https://img.shields.io/badge/platform-Android-3DDC84" alt="Platform">
-  <img src="https://img.shields.io/badge/minSdk-21-3DDC84" alt="Min SDK">
-  <a href="https://github.com/IqwanXD/Jento/releases"><img src="https://img.shields.io/github/downloads/IqwanXD/Jento/total?color=dfb317" alt="Downloads"></a>
-  <a href="https://github.com/IqwanXD/Jento/stargazers"><img src="https://img.shields.io/github/stars/IqwanXD/Jento?style=social" alt="Stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4CAF50" alt="License"></a>
+  <img src="https://img.shields.io/badge/Platform-Android-FE515F" alt="Platform">
+  <img src="https://img.shields.io/badge/MinSdk-21-3DDC84" alt="Min SDK">
+  <a href="https://github.com/IqwanXD/Jento/releases"><img src="https://img.shields.io/github/downloads/IqwanXD/Jento/total?color=318DFF" alt="Downloads"></a>
+  <a href="https://github.com/IqwanXD/Jento/stargazers"><img src="https://img.shields.io/github/stars/IqwanXD/Jento?label=stars&color=dfb317&v=3" alt="stars"></a>
 </p>
 
 ---
